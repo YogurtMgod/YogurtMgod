@@ -1,6 +1,26 @@
 # YogurtMgod
 
-数学专业硕士，正在寻找大模型算法与 Agent 开发实习。我在学习 RAG 和 LangGraph，也用 Python 把模型接入可以实际使用、测试和复查的工具。
+Hi there! 👋
+
+- 🎓 Master's student in Mathematics at Sun Yat-sen University.
+- 🤖 Interested in Large Language Models, AI Agents, and AI applications.
+- 🌱 Always learning, exploring, and building.
+- 💡 Passionate about turning ideas into practical solutions.
+- 🤝 Open to new opportunities and collaborations.
+
+Stay curious. Keep learning. Build something meaningful.
+
+---
+
+你好，很高兴认识你！👋
+
+- 🎓 中山大学数学硕士在读。
+- 🤖 关注大语言模型、AI Agent 及人工智能应用。
+- 🌱 正在学习，持续探索，不断实践。
+- 💡 热衷于将想法转化为具有实际价值的产品。
+- 🤝 期待新的机会，乐于交流与合作。
+
+保持好奇，持续学习，创造有价值的事物。
 
 | 项目 | 我做的工作 | 可以查看的结果 |
 | --- | --- | --- |
